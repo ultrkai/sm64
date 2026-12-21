@@ -805,8 +805,8 @@ Jump to soar high into\n\
 the sky.\n\
 Use the Control Stick to\n\
 guide Mario. Pull back to\n\
-to fly up, press forward\n\
-to nose down, and press [Z]\n\
+fly up, press forward to\n\
+nose down, and press [Z]\n\
 to land."))
 
 DEFINE_DIALOG(DIALOG_065, 1, 6, 30, 200, _("\
@@ -1318,7 +1318,7 @@ Ooooo Nooooo!\n\
 Talk about out-of-body\n\
 experiences--my body\n\
 has melted away!\n\
-Have you run in to any\n\
+Have you run into any\n\
 headhunters lately??\n\
 I could sure use a new\n\
 body!\n\
@@ -1982,7 +1982,7 @@ Enjoy!!!"
 
 DEFINE_DIALOG(DIALOG_161, 1, 4, 30, 200, _("\
 Mario!!!\n\
-It that really you???\n\
+Is that really you???\n\
 It has been so long since\n\
 our last adventure!\n\
 They told me that I might\n\
